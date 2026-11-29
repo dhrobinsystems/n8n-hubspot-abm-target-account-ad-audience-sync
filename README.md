@@ -39,6 +39,8 @@ Account-Based Marketing (ABM) ad audiences frequently go stale when target compa
 
 ## Architecture & Node Breakdown
 
+![Workflow Overview](assets/workflow-overview.png)
+
 ### ASCII Execution Flow
 
 ```text
